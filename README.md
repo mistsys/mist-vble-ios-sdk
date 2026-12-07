@@ -32,4 +32,4 @@ For more detail, please check the implementation in the sample apps.
 
 
 ## Contact Us
-For more information, please visit [www.mist.com](https://www.mist.com/). For questions or assistance, please email us at support@mist.com.
+For help with the Mist iOS SDK, follow HPE's instructions to [create a support ticket](https://networkingdocs.hpe.com/documentation/us/en/software/mist/mist-management/topics/task/support-create-ticket.html). For general product information, visit [Mist](https://www.mist.com/).
