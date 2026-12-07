@@ -4,25 +4,18 @@
 The Mist Location SDK provide applications the indoor bluedot experience using Mist’s 16 vBLE antenna array Access point. This technology allows your application to provide indoor location information and proximity related notification using Mist patented *vBeacon technology*.
 
 ## Latest Release
-* Mist Location SDK iOS is distributed via framework file:            
 
-  * latest version is 4.3.1* [[Download Link]](https://github.com/mistsys/mist-vble-ios-sdk/releases/tag/4.3.1)  
+**CocoaPods is no longer supported for new MistSDK releases.** If your app uses the `MistSDK` pod, follow the [migration instructions](https://github.com/mistsys/mist-vble-ios-sdk/wiki/Home#installation). For background on the public Specs repository, see the [CocoaPods announcement](https://blog.cocoapods.org/CocoaPods-Specs-Repo/).
 
-OR
+**Swift Package Manager:** Add MistSDK to the dependencies in `Package.swift`:
 
-* Mist Location SDK iOS is available on cocoapods.     
+```swift
+dependencies: [
+    .package(url: "https://github.com/mistsys/mist-vble-ios-sdk.git", from: "4.3.1")
+]
+```
 
-  For Mist SDK , include the following dependency in your xcode project:
-
-  ```pod 'MistSDK', '4.3.1'                    ```
-  
-* and Mist Location SDK iOS also available on Swift Package Manager (SPM)
-
-    Once you have your Swift package set up, adding MistSDK as a dependency is as easy as adding it to the dependencies value of your Package.swift.
-
-    dependencies: [
-        .package(url: "https://github.com/mistsys/mist-vble-ios-sdk.git", from: "4.3.1")
-    ]
+**Manual installation:** [Download the MistSDK 4.3.1 framework](https://github.com/mistsys/mist-vble-ios-sdk/releases/tag/4.3.1).
 
 ## Release Notes
 In this version, we are introducing a new, simpler and easier way to integrate our location SDK into your applications. Implementation requires less steps and less code to accomplish. Please see our updated integration guide [here](https://github.com/mistsys/mist-vble-ios-sdk/wiki)
